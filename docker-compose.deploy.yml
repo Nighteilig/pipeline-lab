@@ -1,0 +1,5 @@
+services:
+  app:
+    image: localhost:18081/docker-release-local/pipeline-lab:${APP_TAG:-1.0.0}
+    ports:
+      - "127.0.0.1:8080:8000"
